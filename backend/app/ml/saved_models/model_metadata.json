@@ -1,0 +1,20 @@
+{
+  "name": "AEGIS-AI National Flood Inundation & Severity Model",
+  "version": "RF-Hydro-v2.4",
+  "framework": "scikit-learn 1.4+ / shap 0.44+",
+  "features": [
+    "rainfall_24h",
+    "rainfall_72h_cum",
+    "river_discharge_ratio",
+    "soil_moisture_pct",
+    "elevation_m",
+    "population_density",
+    "infrastructure_vuln",
+    "drainage_capacity_idx"
+  ],
+  "target": "Risk Score (0-100) and Severity Level (Low/Medium/High/Critical)",
+  "prediction_horizon": "24 - 48 Hours Ahead",
+  "geographic_coverage": "Indian Subcontinent Major River Basins",
+  "base_value": 37.11656650181811,
+  "trained_at": "2026-11-09T13:12:49.028393"
+}
